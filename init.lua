@@ -853,10 +853,12 @@ do
   require('luasnip').setup {}
 
   -- `friendly-snippets` contains a variety of premade snippets.
+  -- Forking it makes it easier to add snippets without needing to deal with luasnip.
+  -- You can make your own fork and change this to your username!
   --    See the README about individual language/framework/plugin snippets:
-  --    https://github.com/rafamadriz/friendly-snippets
+  --    https://github.com/hennique/friendly-snippets
   --
-  vim.pack.add { gh 'rafamadriz/friendly-snippets' }
+  vim.pack.add { gh 'hennique/friendly-snippets' }
   require('luasnip.loaders.from_vscode').lazy_load()
 
   -- [[ Autocomplete Engine ]]
