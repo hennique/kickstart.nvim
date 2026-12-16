@@ -32,7 +32,7 @@ rm -f nvim-linux-x86_64.tar.gz
 rm -rf $HOME/.local/lib/nvim/ $HOME/.local/share/nvim/
 mv ./nvim-linux-x86_64/bin/nvim $HOME/.local/bin/
 mv ./nvim-linux-x86_64/lib/nvim/ $HOME/.local/lib/
-mv ./nvim-linux-x86_64/share/applications/nvim.desktop $HOME/.local/share/applications/
+mv ./nvim-linux-x86_64/share/applications/org.neovim.nvim.desktop $HOME/.local/share/applications/
 mv ./nvim-linux-x86_64/share/icons/hicolor/128x128/apps/nvim.png $HOME/.local/share/icons/hicolor/128x128/apps/
 mv ./nvim-linux-x86_64/share/man/man1/nvim.1 $HOME/.local/share/man/man1/
 mv ./nvim-linux-x86_64/share/nvim/ $HOME/.local/share/
