@@ -18,6 +18,10 @@
       "rev": "d016443b1275c990cb7b278777e1129ee403191f",
       "src": "https://github.com/stevearc/conform.nvim"
     },
+    "copilot.vim": {
+      "rev": "a12fd5672110c8aa7e3c8419e28c96943ca179be",
+      "src": "https://github.com/github/copilot.vim"
+    },
     "fidget.nvim": {
       "rev": "9e0201673e08e997e7cf52afca5565c70bd117f3",
       "src": "https://github.com/j-hui/fidget.nvim"
@@ -96,7 +100,7 @@
       "src": "https://github.com/mfussenegger/nvim-lint"
     },
     "nvim-lspconfig": {
-      "rev": "4a70d93bc331b7f6625072a3a688b3c2fffe0189",
+      "rev": "f196f193519c804a86a0bf84d31663c3e80f6625",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-nio": {
